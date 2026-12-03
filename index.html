@@ -87,8 +87,12 @@
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 40px 24px;
+        }
+
+        .project {
+            min-width: 0;
         }
 
         .thumbnail {
@@ -99,6 +103,13 @@
             color: #888888;
             font-size: 13px;
             letter-spacing: 2px;
+        }
+
+        .project-image {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            display: block;
         }
 
         .project h3 {
@@ -166,19 +177,22 @@
 
             <h2 class="section-title">SELECTED WORK</h2>
 
-           
-<img src="Angular Gothic “Meet Your Maker”.png"
-     alt="Funeral Man: Meet Your Maker"
-     style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;">
-
+            <div class="projects">
 
                 <article class="project">
-                    <div class="thumbnail">01 — GAME</div>
+
+                    <img
+                        class="project-image"
+                        src="Angular Gothic “Meet Your Maker”.png"
+                        alt="Funeral Man: Meet Your Maker">
+
                     <h3>FUNERAL MAN</h3>
                     <p>Meet Your Maker | Interactive Entertainment</p>
+
                     <a href="https://thegoodvilln.github.io/funeral-man/"
                        target="_blank"
                        rel="noopener noreferrer">PLAY GAME</a>
+
                 </article>
 
                 <article class="project">
