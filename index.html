@@ -112,6 +112,14 @@
             display: block;
         }
 
+        .project-video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            background: #000000;
+            display: block;
+        }
+
         .project h3 {
             font-size: 24px;
             margin-bottom: 5px;
@@ -202,9 +210,23 @@
                 </article>
 
                 <article class="project">
-                    <div class="thumbnail">03 — DIGITAL HUMANS</div>
-                    <h3>TIA &amp; GIA</h3>
-                    <p>AI Characters &amp; Digital Performance</p>
+
+                    <video
+                        class="project-video"
+                        controls
+                        playsinline
+                        preload="metadata"
+                        aria-label="Tia digital human demonstration">
+
+                        <source src="tia-web.mp4" type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                    <h3>TIA</h3>
+                    <p>Interactive Digital Human</p>
+
                 </article>
 
                 <article class="project">
