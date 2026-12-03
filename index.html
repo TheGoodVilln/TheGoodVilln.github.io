@@ -5,52 +5,227 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Duane Allen | Creative Portfolio</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background: #080808;
             color: #ffffff;
             font-family: Arial, sans-serif;
             margin: 0;
-            min-height: 100vh;
-            display: grid;
-            place-items: center;
-            text-align: center;
         }
 
-        main {
-            padding: 30px;
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px 6%;
+            border-bottom: 1px solid #252525;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        a:hover {
+            color: #aaaaaa;
+        }
+
+        a:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 5px;
+        }
+
+        .hero {
+            padding: 120px 6%;
         }
 
         h1 {
-            font-size: clamp(36px, 7vw, 100px);
-            letter-spacing: -0.04em;
+            font-size: clamp(48px, 10vw, 150px);
+            letter-spacing: -0.06em;
+            line-height: 0.95;
             margin: 0;
         }
 
         h2 {
-            font-size: 20px;
+            font-size: 22px;
             font-weight: normal;
         }
 
         p {
-            color: #999999;
+            color: #aaaaaa;
             line-height: 1.6;
         }
 
-        footer {
-            margin-top: 60px;
-            font-size: 11px;
-            color: #777777;
+        section {
+            padding: 60px 6%;
+            border-top: 1px solid #252525;
+        }
+
+        .section-title {
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 35px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px 24px;
+        }
+
+        .thumbnail {
+            background: #181818;
+            aspect-ratio: 16 / 9;
+            display: grid;
+            place-items: center;
+            color: #888888;
+            font-size: 13px;
             letter-spacing: 2px;
+        }
+
+        .project h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .project p {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .project a {
+            color: white;
+            font-size: 13px;
+            text-underline-offset: 5px;
+        }
+
+        footer {
+            padding: 40px 6%;
+            border-top: 1px solid #252525;
+            color: #999999;
+            font-size: 11px;
+            letter-spacing: 2px;
+            line-height: 2;
+        }
+
+        @media (max-width: 700px) {
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 80px 6%;
+            }
+
+            .nav-links {
+                gap: 18px;
+            }
         }
     </style>
 </head>
+
 <body>
+
+    <nav>
+        <a href="#home"><strong>DA.</strong></a>
+
+        <div class="nav-links">
+            <a href="#work">WORK</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+    </nav>
+
     <main>
-        <h1>DUANE ALLEN</h1>
-        <h2>Multidisciplinary Creative &amp; Director</h2>
-        <p>Film. Art. Games. AI & Creative Technology.</p>
-        <footer>THE GOOD VILLAIN COMPANY LLC</footer>
+
+        <header class="hero" id="home">
+            <h1>DUANE ALLEN</h1>
+            <h2>Multidisciplinary Creative &amp; Director</h2>
+            <p>Film. Art. Games. AI &amp; Creative Technology.</p>
+        </header>
+
+        <section id="work">
+
+            <h2 class="section-title">SELECTED WORK</h2>
+
+            <div class="projects">
+
+                <article class="project">
+                    <div class="thumbnail">01 — GAME</div>
+                    <h3>FUNERAL MAN</h3>
+                    <p>Meet Your Maker | Interactive Entertainment</p>
+                    <a href="https://thegoodvilln.github.io/funeral-man/"
+                       target="_blank"
+                       rel="noopener noreferrer">PLAY GAME</a>
+                </article>
+
+                <article class="project">
+                    <div class="thumbnail">02 — FILM</div>
+                    <h3>TOKYO BLIZZARD</h3>
+                    <p>Science Fiction | In Development</p>
+                </article>
+
+                <article class="project">
+                    <div class="thumbnail">03 — DIGITAL HUMANS</div>
+                    <h3>TIA &amp; GIA</h3>
+                    <p>AI Characters &amp; Digital Performance</p>
+                </article>
+
+                <article class="project">
+                    <div class="thumbnail">04 — TECHNOLOGY</div>
+                    <h3>GOOD VILLAIN SHOT LIST</h3>
+                    <p>AI &amp; Creative Production Tools</p>
+                </article>
+
+                <article class="project">
+                    <div class="thumbnail">05 — ART</div>
+                    <h3>THE VIOLENCE OF COLORS</h3>
+                    <p>Fine Art &amp; Original IP</p>
+                </article>
+
+                <article class="project">
+                    <div class="thumbnail">06 — FILM</div>
+                    <h3>SELECTED FILMS</h3>
+                    <p>Directing &amp; Production</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">ABOUT</h2>
+            <p>Multidisciplinary creative and director working across film, art, games, artificial intelligence and creative technology.</p>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">CONTACT</h2>
+            <p>Professional contact information coming soon.</p>
+        </section>
+
     </main>
+
+    <footer>
+        &copy; 2026 DUANE ALLEN<br>
+        THE GOOD VILLAIN COMPANY LLC
+    </footer>
+
 </body>
 </html>
